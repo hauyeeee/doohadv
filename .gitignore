@@ -28,3 +28,8 @@ dist-ssr
 serviceAccountKey.json
 functions/.env
 service-account-key.json
+
+# env files
+.env
+.env.*
+!.env.example
